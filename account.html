@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Account and login page for NovaLane with profile access and order history links." />
+  <title>Account — NovaLane</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="page-account">
+  <div class="page-shell">
+    <header class="header">
+      <div class="topbar">
+        <div class="brand"><a href="index.html">Nova<span>Lane</span></a></div>
+        <div class="top-actions">
+          <button class="icon-btn nav-toggle" id="navToggle" aria-label="Toggle menu"><span class="icon-menu"></span></button>
+          <nav class="header-links nav-menu" id="mobileNav">
+            <a class="nav-pill" href="categories.html">Categories</a>
+            <a class="nav-pill" href="products.html">Products</a>
+            <a class="nav-pill" href="wishlist.html">Wishlist</a>
+            <a class="nav-pill active" href="account.html">Profile</a>
+            <a class="nav-pill" href="cart.html">Cart</a>
+          </nav>
+          <div class="action-links">
+            <a class="icon-btn" href="wishlist.html" title="Wishlist"><span class="icon-heart"></span><span class="icon-counter" id="wishlistCount">0</span></a>
+            <a class="icon-btn" href="account.html" title="Account"><span class="icon-user"></span></a>
+            <a class="icon-btn" href="cart.html" title="Cart"><span class="icon-cart"></span><span class="icon-counter" id="cartCount">0</span></a>
+            <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"><span class="icon-moon"></span></button>
+            <button class="icon-btn" id="chatOpen" aria-label="Open support chat"><span class="icon-chat"></span></button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-nav">
+        <div class="hero-logo"><a href="index.html">Nova</a></div>
+        <div class="search-wrap">
+          <div class="search-field">
+            <span class="icon-search"></span>
+            <input type="search" id="searchInput" placeholder="Search account settings..." autocomplete="off" />
+          </div>
+          <div class="search-suggestions" id="searchSuggestions">
+            <button>Orders</button>
+            <button>Addresses</button>
+            <button>Support</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="section account-panel">
+        <div class="section-heading split">
+          <div>
+            <h1>Welcome back</h1>
+            <p>Sign in to track orders, manage your wishlist, and review purchase history.</p>
+          </div>
+          <a class="link-text" href="products.html">Start shopping</a>
+        </div>
+
+        <div class="account-grid">
+          <div class="account-card">
+            <h3>Member login</h3>
+            <form class="account-form">
+              <label><span>Email</span><input type="email" placeholder="hello@novalane.com" /></label>
+              <label><span>Password</span><input type="password" placeholder="Enter password" /></label>
+              <button class="button primary" type="submit">Sign in</button>
+            </form>
+          </div>
+          <div class="account-card">
+            <h3>New to NovaLane?</h3>
+            <p>Create an account to save favorites, checkout faster, and track your orders.</p>
+            <button class="button secondary">Create account</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer footer-compact">
+      <div class="footer-grid">
+        <div>
+          <h3>NovaLane</h3>
+          <p>Premium shopping built for discovery and convenience.</p>
+        </div>
+        <div>
+          <h4>Helpful links</h4>
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="cart.html">Cart</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="mailto:support@novalane.com">support@novalane.com</a>
+        </div>
+      </div>
+      <p class="footer-note">© 2026 NovaLane.</p>
+    </footer>
+  </div>
+
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-header">
+      <div>
+        <strong>Live Support</strong>
+        <span>Chat with us anytime</span>
+      </div>
+      <button class="icon-btn" id="chatClose"><span class="icon-close"></span></button>
+    </div>
+    <div class="chat-body">
+      <div class="chat-message assistant">Need help with your account or order? I'm here to help.</div>
+    </div>
+    <form class="chat-input">
+      <input type="text" placeholder="Write a message..." />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
